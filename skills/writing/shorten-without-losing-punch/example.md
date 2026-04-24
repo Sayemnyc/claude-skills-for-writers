@@ -20,9 +20,9 @@
 
 ### What I cut and why
 
-- Removed the opening "I have been thinking a lot lately about why" — pure setup. The second sentence carries the same point.
-- Removed "I think the common explanation is burnout, and burnout is part of it, but I do not think burnout is the full picture" — three hedges. Tightened to "Burnout is part of it but not the full picture."
-- Removed "It is something I have noticed in conversations with friends, and I have been trying to figure out what is actually happening" — meta-commentary about the writer's process. Reader does not need it.
+- Removed the opening "I have been thinking a lot lately about why" because it was pure setup. The second sentence carries the same point.
+- Removed "I think the common explanation is burnout, and burnout is part of it, but I do not think burnout is the full picture" because of three hedges. Tightened to "Burnout is part of it but not the full picture."
+- Removed "It is something I have noticed in conversations with friends, and I have been trying to figure out what is actually happening" because it is meta-commentary about the writer's process. Reader does not need it.
 - Kept "The work starts driving itself" intact. That is the line that lands.
 - Kept the closing intact. It is the payoff and earns its place.
 

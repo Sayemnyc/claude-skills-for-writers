@@ -54,9 +54,9 @@ Return a numbered list of ten headlines. After each, one short line of analysis.
 [...continue for 10]
 
 My pick:
-1. [headline] — [why]
-2. [headline] — [why]
-3. [headline] — [why]
+1. [headline] - [why]
+2. [headline] - [why]
+3. [headline] - [why]
 
 If I had to ship one, it would be [headline]. Reason: [one sentence].
 ```

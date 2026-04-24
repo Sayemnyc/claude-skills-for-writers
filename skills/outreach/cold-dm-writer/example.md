@@ -18,6 +18,6 @@ Maria, your post about killing the monthly reporting meeting and replacing it wi
 
 ### What to swap
 
-- "killing the monthly reporting meeting" — swap with the specific phrase Maria actually used in the post. Match her language, not yours.
-- "I run a 12-person team and we just spent four hours yesterday in a meeting" — make this true and specific to your week. The meeting count and team size pull more weight than vague "we struggle with meetings."
-- "the part that surprised me" — pick the specific part. Yours might not be the six-hour number. It might be how she sold it to the team.
+- "killing the monthly reporting meeting" - swap with the specific phrase Maria actually used in the post. Match her language, not yours.
+- "I run a 12-person team and we just spent four hours yesterday in a meeting" - make this true and specific to your week. The meeting count and team size pull more weight than vague "we struggle with meetings."
+- "the part that surprised me" - pick the specific part. Yours might not be the six-hour number. It might be how she sold it to the team.

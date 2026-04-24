@@ -71,9 +71,9 @@ I am not a developer. I spent fifteen years running restaurant operations in New
 
 ## See also
 
-- [examples/real-outputs.md](examples/real-outputs.md) — three real before-and-after examples
-- [docs/WHAT_ARE_SKILLS.md](docs/WHAT_ARE_SKILLS.md) — plain-English explainer
-- [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) — how to submit your own
+- [examples/real-outputs.md](examples/real-outputs.md): three real before-and-after examples
+- [docs/WHAT_ARE_SKILLS.md](docs/WHAT_ARE_SKILLS.md): plain-English explainer
+- [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md): how to submit your own
 
 ---
 

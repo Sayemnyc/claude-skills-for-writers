@@ -42,7 +42,7 @@ Return five posts, numbered, in the order you would publish them across the week
 
 ```
 ---
-**Post [n] — [angle name]**
+**Post [n]: [angle name]**
 **Suggested day:** [Mon/Tue/Wed/Thu/Fri]
 **Hook line:** [first line, separated for emphasis]
 

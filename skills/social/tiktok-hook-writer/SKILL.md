@@ -55,9 +55,9 @@ Return a numbered list of ten hooks. After each, one short line of analysis: mod
 [continue for 10]
 
 Top three:
-1. [hook] — [why]
-2. [hook] — [why]
-3. [hook] — [why]
+1. [hook] - [why]
+2. [hook] - [why]
+3. [hook] - [why]
 
 If recording today, I would lead with [hook]. Reason: [one sentence].
 ```

@@ -40,8 +40,8 @@
 
 ## Top three
 
-1. **The first month after I quit my job, I forgot what day it was.** — Specific, immediate, the kind of confession that earns the next ten seconds.
-2. **The hardest part of leaving my job was not the money.** — Pattern interrupt that creates the question the rest of the video answers.
-3. **Stop romanticizing the empty calendar.** — Sharp claim, low-context. Best for cold reach.
+1. **The first month after I quit my job, I forgot what day it was.** Specific, immediate, the kind of confession that earns the next ten seconds.
+2. **The hardest part of leaving my job was not the money.** Pattern interrupt that creates the question the rest of the video answers.
+3. **Stop romanticizing the empty calendar.** Sharp claim, low-context. Best for cold reach.
 
 If recording today, I would lead with **The first month after I quit my job, I forgot what day it was.** Reason: it is specific, it is in the creator's voice, and it sets up the calendar reveal without giving it away.

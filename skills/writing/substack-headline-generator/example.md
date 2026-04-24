@@ -38,8 +38,8 @@ A 900-word personal essay about leaving a corporate job and discovering the empt
 
 ## My pick
 
-1. **The grief is not the money. It is the calendar.** — Pulls hard from a real line in the post. Specific. Surprising. Not clickbait.
-2. **For people who quit and cannot tell what day it is** — Identity-targeted, will overperform with the existing readership.
-3. **I quit a corporate job. The empty calendar broke me.** — Confession lands well on Substack. Sets the stakes immediately.
+1. **The grief is not the money. It is the calendar.** Pulls hard from a real line in the post. Specific. Surprising. Not clickbait.
+2. **For people who quit and cannot tell what day it is.** Identity-targeted, will overperform with the existing readership.
+3. **I quit a corporate job. The empty calendar broke me.** Confession lands well on Substack. Sets the stakes immediately.
 
 If I had to ship one, it would be **The grief is not the money. It is the calendar.** Reason: it makes a claim, it is in the writer's voice, and the body of the post earns it.

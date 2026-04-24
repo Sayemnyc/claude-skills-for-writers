@@ -22,6 +22,6 @@ Hi David. I read your post on translating consulting work into product on a resu
 
 ### What to swap
 
-- "Reframing client engagements that were really strategy work" — replace with the specific kind of work you have done. The more specific the friction, the more David can actually help.
-- "The week of [date]" — pick a real week, two to ten days out. Closer than two days feels rushed. Further than two weeks gets forgotten.
+- "Reframing client engagements that were really strategy work" - replace with the specific kind of work you have done. The more specific the friction, the more David can actually help.
+- "The week of [date]" - pick a real week, two to ten days out. Closer than two days feels rushed. Further than two weeks gets forgotten.
 - The closing thank-you for the post is real. Only include it if it is true. If it is true, it is the strongest line in the message.

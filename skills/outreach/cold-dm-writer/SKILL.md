@@ -46,9 +46,9 @@ This is the only structure. Do not deviate.
 
 The single biggest difference between cold DMs that get replies and ones that get ignored is whether the hook is specific. Test:
 
-- "I loved your post" — generic. Burn it.
-- "I loved your post about leadership" — generic. Burn it.
-- "Your post about leaving the corporate calendar was the first thing I read this year that named the thing I was feeling" — specific. Keep it.
+- "I loved your post" is generic. Burn it.
+- "I loved your post about leadership" is generic. Burn it.
+- "Your post about leaving the corporate calendar was the first thing I read this year that named the thing I was feeling" is specific. Keep it.
 
 The sender has to do the work of being specific. If the sender does not have anything specific to say, the message is not ready.
 

@@ -10,7 +10,7 @@
 
 ---
 
-**Post 1 — personal story**
+**Post 1: personal story**
 **Suggested day:** Tuesday
 **Hook line:** The first month after I left my job, I forgot what day of the week it was.
 
@@ -28,7 +28,7 @@ If you are about to leave your job, plan the calendar before you plan the budget
 
 ---
 
-**Post 2 — contrarian take**
+**Post 2: contrarian take**
 **Suggested day:** Wednesday
 **Hook line:** Stop romanticizing the empty calendar.
 
@@ -46,7 +46,7 @@ The first thing to build the week you leave your job is not a business plan. It 
 
 ---
 
-**Post 3 — tactical breakdown**
+**Post 3: tactical breakdown**
 **Suggested day:** Thursday
 **Hook line:** A simple system for the first month after you leave a job.
 
@@ -65,7 +65,7 @@ Do this and the first month feels survivable. Skip it and you will spend three w
 
 ---
 
-**Post 4 — observation post**
+**Post 4: observation post**
 **Suggested day:** Friday
 **Hook line:** Most career advice plans for the income drop. Almost none plans for the calendar drop.
 
@@ -79,7 +79,7 @@ The calendar drop is not a budget problem. It is a rhythm problem. And it deserv
 
 ---
 
-**Post 5 — question post**
+**Post 5: question post**
 **Suggested day:** Monday
 **Hook line:** What did the first month after leaving a job actually feel like for you?
 
